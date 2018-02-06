@@ -1,10 +1,6 @@
-* [[Home]]
-* [[インストールガイド|インストールガイド]]
-* [[プログラミングガイド]]
-  * [[はじめに|プログラミングガイド はじめに]]
-  * [[広告枠IDの取得|プログラミングガイド 広告枠IDの取得]]
-  * [[簡易版インフィード広告|プログラミングガイド 簡易版インフィード広告]]
-  * [[カスタムインフィード広告|プログラミングガイド カスタムインフィード広告]]
-  * [[動画広告への対応|プログラミングガイド 動画広告への対応]]
-* [[Q&A|QA]]
-* [[更新履歴|CHANGELOG]]
+## Docs
+- [RFP-Android-SDK Docs](https://fout.github.io/RFP-Android-SDK/)
+
+## javadoc
+- [javadoc/sdk](https://fout.github.io/RFP-Android-SDK/sdk/)
+- [javadoc/sdk-video](https://fout.github.io/RFP-Android-SDK/sdk-video/)
